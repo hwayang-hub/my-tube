@@ -951,3 +951,35 @@ document.querySelector('.logo').addEventListener('click', function () {
 
     window.scrollTo(0, 0);
 });
+// =====================================
+// API 없이 테스트 영상 재생
+// =====================================
+
+function playTestVideo() {
+
+    const playerModal =
+        document.getElementById("playerModal");
+
+    const youtubePlayer =
+        document.getElementById("youtubePlayer");
+
+    const playerTitle =
+        document.getElementById("playerTitle");
+
+    const playerChannel =
+        document.getElementById("playerChannel");
+
+    // 테스트용 YouTube 영상
+    const videoId = "dQw4w9WgXcQ";
+
+    youtubePlayer.src =
+        `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+
+    playerTitle.textContent =
+        "YouTube 테스트 영상";
+
+    playerChannel.textContent =
+        "YouTube";
+
+    playerModal.style.display = "flex";
+}
